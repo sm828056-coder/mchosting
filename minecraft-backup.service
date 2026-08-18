@@ -1,0 +1,11 @@
+[Unit]
+Description=Minecraft backup service for myserver
+Requires=minecraft-myserver.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/bin/mc-backup.sh
+User=root
+
+[Install]
+WantedBy=multi-user.target
